@@ -5,7 +5,6 @@ import { Flex } from './styles/Flex.styled';
 import { Button } from './styles/Button.styled';
 import { GiMountaintop } from "react-icons/gi";
 import { BsDownload } from "react-icons/bs";
-import { ReactNavbar } from "react-responsive-animate-navbar";
 
 
 export default function Header() {
