@@ -18,7 +18,7 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "react-scripts start",
+    "start": "node scripts/start.js",
     "build": "react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
@@ -50,6 +50,7 @@
     "svgo": "2.8.4",
     "uuid": "11.1.1",
     "webpack-dev-middleware": "7.4.6",
+    "webpack-dev-server": "5.2.7",
     "websocket-driver": "0.8.3"
   }
 }
